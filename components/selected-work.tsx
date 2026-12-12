@@ -8,7 +8,7 @@ import { SectionHeading } from "@/components/section-heading";
 import { TransitionLink } from "@/components/transition-link";
 const filters = [
   { key: "all", label: "All" },
-  { key: "real", label: "Real Projects" },
+  { key: "engineering", label: "Engineering" },
   { key: "exploration", label: "Exploration" },
 ] as const;
 export function SelectedWork() {
@@ -65,8 +65,8 @@ export function SelectedWork() {
         </AnimatePresence>
       </motion.div>
       <p className="work-footnote">
-        <span>Real businesses. Considered interfaces. Reliable systems.</span>
-        <span>SELECTED WORK / 01—04</span>
+        <span>Concept websites. Considered interfaces. Reliable systems.</span>
+        <span>SELECTED WORK / 01—03</span>
       </p>
     </section>
   );

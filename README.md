@@ -1,6 +1,6 @@
 # Ricardo Rocha Alves — Portfólio Full Stack
 
-Portfólio profissional desenvolvido para apresentar minha experiência como **Desenvolvedor de Software Full Stack**, reunindo projetos reais, estudos de caso, experiência profissional, stack e informações de contato em uma experiência web responsiva e acessível.
+Portfólio profissional desenvolvido para apresentar minha experiência como **Desenvolvedor de Software Full Stack**, reunindo projetos de engenharia, websites conceituais, estudos de caso, experiência profissional, stack e informações de contato em uma experiência web responsiva e acessível.
 
 🌐 **Site:** [portifolio-ricardo-phi.vercel.app](https://portifolio-ricardo-phi.vercel.app)
 
@@ -16,7 +16,7 @@ O conteúdo reúne diferentes áreas da minha atuação:
 
 - **Backend:** APIs REST, arquitetura, regras de negócio, autenticação, bancos relacionais e testes automatizados.
 - **Frontend:** React, Next.js, TypeScript, interfaces responsivas e experiências visuais modernas.
-- **Projetos reais:** websites desenvolvidos para empresas e profissionais.
+- **Websites conceituais:** modelos e templates demonstrativos para marcas fictícias.
 - **Engenharia de software:** preocupação com qualidade, acessibilidade, manutenibilidade e testes.
 
 Embora este README esteja em português, o conteúdo principal do portfólio está atualmente em **inglês**, pensando também em oportunidades internacionais.
@@ -25,21 +25,13 @@ Embora este README esteja em português, o conteúdo principal do portfólio est
 
 ## Projetos apresentados
 
-### Rômulo Rolim — Clínica Odontológica
+### Casa Liora — Website Conceitual
 
-Projeto real de website institucional para uma clínica odontológica.
+Site modelo para uma marca fictícia de estética. Projeto demonstrativo de portfólio, sem vínculo com uma empresa real; equipe e informações institucionais são fictícias.
 
-**Tecnologias:** Next.js, React, TypeScript, Tailwind CSS e Vercel.
+**Tecnologias:** Next.js e React.
 
-🔗 [Ver site](https://romulo-rolim.vercel.app)
-
-### ERCON Contabilidade
-
-Projeto real de website institucional para um escritório de contabilidade, com foco em apresentação de serviços, credibilidade e contato.
-
-**Tecnologias:** HTML, CSS, JavaScript e Vercel.
-
-🔗 [Ver site](https://ercon-contabilidade.vercel.app)
+🔗 [Ver demonstração](https://casa-liora-demo.vercel.app/)
 
 ### Accountability Buddy — Backend API
 
@@ -49,13 +41,13 @@ O projeto utiliza Node.js, TypeScript, Express, PostgreSQL, Prisma, Supabase Aut
 
 🔗 [Ver repositório](https://github.com/Ricardo-9/accountability-buddy-backend)
 
-### Danielle Alves — Experiência Web
+### Vitta Clinic — Healthcare Website Template
 
-Exploração frontend voltada para uma experiência de nutrição, com foco em composição visual, responsividade, tipografia e hierarquia de conteúdo.
+Template de exemplo para uma clínica fictícia, com foco em composição visual, responsividade e apresentação de serviços. Informações e contatos são demonstrativos; não representa um projeto contratado por uma clínica real.
 
 **Tecnologias:** Next.js, React, TypeScript e Tailwind CSS.
 
-🔗 [Ver site](https://nutricionista-danielle-alves.vercel.app)
+🔗 [Ver demonstração](https://clinica-generico-template.vercel.app)
 
 ---
 

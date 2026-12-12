@@ -1,22 +1,23 @@
 import { test, expect } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 
-test("project filters distinguish real business work from exploration", async ({
+test("project filters distinguish engineering work from exploration", async ({
   page,
 }) => {
   await page.goto("/");
   const cards = page.locator("#work .project-card");
-  await expect(cards).toHaveCount(4);
+  await expect(cards).toHaveCount(3);
   await page
-    .getByRole("button", { name: "Real Projects", exact: true })
+    .getByRole("button", { name: "Engineering", exact: true })
     .click();
-  await expect(cards).toHaveCount(2);
-  await expect(cards.first()).toContainText("Rômulo Rolim");
-  await page.getByRole("button", { name: "Exploration", exact: true }).click();
   await expect(cards).toHaveCount(1);
-  await expect(cards).toContainText("Danielle Alves");
+  await expect(cards.first()).toContainText("Accountability Buddy");
+  await page.getByRole("button", { name: "Exploration", exact: true }).click();
+  await expect(cards).toHaveCount(2);
+  await expect(cards.nth(0)).toContainText("Concept Website");
+  await expect(cards.nth(1)).toContainText("Example Template");
   await page.getByRole("button", { name: "All", exact: true }).click();
-  await expect(cards).toHaveCount(4);
+  await expect(cards).toHaveCount(3);
 });
 
 test("service disclosures work with a keyboard and only one remains expanded", async ({
@@ -73,7 +74,7 @@ test("case-study transition, back navigation, related work, and external links",
   await expect(page.locator("#route-curtain")).toHaveCSS("opacity", "0");
   await page.getByRole("link", { name: "View All Work", exact: true }).click();
   await expect(page).toHaveURL("/work");
-  await expect(page.locator(".project-card")).toHaveCount(4);
+  await expect(page.locator(".project-card")).toHaveCount(3);
   expect(errors).toEqual([]);
 });
 
@@ -81,10 +82,9 @@ test("all case studies load directly with real images and correct contact links"
   page,
 }) => {
   for (const slug of [
-    "romulo-rolim",
-    "ercon-contabilidade",
+    "casa-liora",
     "accountability-buddy",
-    "danielle-alves",
+    "clinica-generico",
   ]) {
     const response = await page.goto(`/work/${slug}`);
     expect(response?.status()).toBe(200);
@@ -149,11 +149,11 @@ test("reduced motion disables opening animations and keeps the content usable", 
   await expect(page.locator(".hero-name")).toBeVisible();
   await page
     .getByRole("link", {
-      name: "View Rômulo Rolim — Dental Clinic case study",
+      name: "View Casa Liora — Aesthetics Concept Website case study",
       exact: true,
     })
     .click();
-  await expect(page).toHaveURL("/work/romulo-rolim");
+  await expect(page).toHaveURL("/work/casa-liora");
   await expect(page.locator("#route-curtain")).toHaveCSS("opacity", "0");
 });
 
@@ -266,9 +266,9 @@ test("extension attributes on body are tolerated without hiding descendant hydra
     await page.goto("/");
     // A working client interaction establishes that hydration completed.
     await page
-      .getByRole("button", { name: "Real Projects", exact: true })
+      .getByRole("button", { name: "Engineering", exact: true })
       .click();
-    await expect(page.locator("#work .project-card")).toHaveCount(2);
+    await expect(page.locator("#work .project-card")).toHaveCount(1);
     await expect(page.locator("body")).toHaveAttribute(
       "data-gr-ext-installed",
       "",

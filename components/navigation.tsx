@@ -3,7 +3,7 @@ import { useRef, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import { Availability } from "@/components/social-links";
 const links = [
-  { label: "Work", id: "work", count: "04" },
+  { label: "Work", id: "work", count: "03" },
   { label: "Services", id: "services", count: "04" },
   { label: "Experience", id: "experience", count: "02" },
   { label: "Contact", id: "contact" },

@@ -3,7 +3,12 @@ export type Project = {
   number: string;
   title: string;
   subtitle: string;
-  label: "Real Project" | "Engineering Project" | "Exploration";
+  label:
+    | "Real Project"
+    | "Engineering Project"
+    | "Exploration"
+    | "Concept Website"
+    | "Example Template";
   filter: "real" | "engineering" | "exploration";
   category: string;
   role: string;
@@ -24,104 +29,53 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "romulo-rolim",
+    slug: "casa-liora",
     number: "01",
-    title: "Rômulo Rolim",
-    subtitle: "Dental Clinic",
-    label: "Real Project",
-    filter: "real",
-    category: "Institutional Website",
+    title: "Casa Liora",
+    subtitle: "Aesthetics Concept Website",
+    label: "Concept Website",
+    filter: "exploration",
+    category: "Fictional Brand / Demo",
     role: "Frontend Development / Web Design",
     description:
-      "A responsive website for a real dental clinic, bringing its treatments, people and photography into a clear digital experience.",
-    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vercel"],
-    image: "/images/projects/romulo.webp",
-    imageAlt: "Rômulo Rolim dental clinic website",
+      "A model website for a fictional aesthetics brand. An independent portfolio concept, not a commission for a real company.",
+    technologies: ["Next.js", "React"],
+    image: "/images/projects/casa-liora.webp",
+    imageAlt: "Casa Liora — fictional demonstration website",
     gallery: [
       {
-        src: "/images/projects/romulo.webp",
-        alt: "The Rômulo Rolim dental clinic homepage",
+        src: "/images/projects/casa-liora.webp",
+        alt: "Casa Liora: homepage of the demonstration website",
       },
       {
-        src: "/images/projects/romulo-detail.webp",
-        alt: "Treatment presentation and supporting content on the Rômulo Rolim website",
+        src: "/images/projects/casa-liora-detail.webp",
+        alt: "Casa Liora: supporting content and visual composition in the demonstration",
       },
     ],
-    liveUrl: "https://romulo-rolim.vercel.app",
+    liveUrl: "https://casa-liora-demo.vercel.app/",
     overview:
-      "An institutional website developed using the dental clinic’s real information, services and photography. The experience gives prospective patients a place to understand the clinic, explore treatments and find a direct route to contact.",
+      "Casa Liora is a fictional aesthetics brand created for a portfolio demonstration. Its team, institutional information and testimonials are illustrative. The website explores a complete visual identity and a detailed service presentation without representing a real business.",
     challenge:
-      "The clinic needed a stronger digital presence that could present its treatments professionally and create a clear path from online discovery to patient contact.",
+      "Create a cohesive aesthetics website that balances an expressive visual identity with readable treatment information and a clear visitor journey.",
     approach:
-      "I organized the clinic’s information around the questions a prospective patient would bring: what treatments are available, who provides them, where the clinic is and how to get in touch. The visual direction pairs the clinic’s own photography with a clear information hierarchy and accessible contact points.",
+      "Warm neutral tones, terracotta accents and editorial typography establish the visual direction. Treatment sections, team profiles and an illustrative appointment flow turn that direction into a complete demonstration.",
     contributions: [
-      "Designed and implemented the interface and responsive layouts.",
-      "Structured the clinic, treatment and social proof content.",
-      "Integrated the clinic’s own photography and service information.",
-      "Built the WhatsApp, location and contact flows.",
-      "Refined the mobile experience and deployed the website.",
+      "Designed and implemented the concept website.",
+      "Composed the homepage, treatment presentation and supporting content.",
+      "Organized the demonstration journey from discovery to an illustrative appointment request.",
     ],
     implementation: [
-      "Next.js, React and TypeScript structure the frontend, with Tailwind CSS for styling.",
-      "Responsive page composition adapts treatment information and imagery to smaller screens.",
-      "Calls to action connect key sections to the clinic’s contact flow.",
-      "Clinic photography and social proof support the presentation of the real business.",
-      "The website is available through its Vercel deployment.",
+      "Next.js and React deliver the web interface.",
+      "Editorial typography, portrait imagery and warm colors define the fictional identity.",
+      "The appointment form is explicitly demonstrative and asks visitors to use fictional data.",
+      "The website identifies its brand, team and institutional content as fictional.",
     ],
     result:
-      "A deployed, responsive institutional website with treatment information, clinic photography, social proof and direct contact options.",
-  },
-  {
-    slug: "ercon-contabilidade",
-    number: "02",
-    title: "ERCON",
-    subtitle: "Accounting Office",
-    label: "Real Project",
-    filter: "real",
-    category: "Institutional Website",
-    role: "Frontend Development / Web Design",
-    description:
-      "A modern institutional website for a real accounting office, built around credibility, clear services and direct client contact.",
-    technologies: ["HTML", "CSS", "JavaScript", "Vercel"],
-    image: "/images/projects/ercon.webp",
-    imageAlt: "ERCON accounting office website",
-    gallery: [
-      {
-        src: "/images/projects/ercon.webp",
-        alt: "The ERCON accounting office homepage",
-      },
-      {
-        src: "/images/projects/ercon-detail.webp",
-        alt: "Service presentation on the ERCON accounting website",
-      },
-    ],
-    liveUrl: "https://ercon-contabilidade.vercel.app",
-    overview:
-      "A dedicated institutional website for ERCON, a real accounting office. The project brings the firm’s identity and services into a cohesive digital destination with a straightforward path to starting a conversation.",
-    challenge:
-      "Create a professional digital destination that could explain the firm’s services and identity more clearly than relying only on social media and direct messaging.",
-    approach:
-      "I adapted the firm’s identity into a restrained visual direction and organized the content around its services. Clear hierarchy, responsive layouts and direct calls to action keep the experience focused on understanding the business and making contact.",
-    contributions: [
-      "Established the visual direction and adapted the firm’s identity for the web.",
-      "Designed the institutional structure and service hierarchy.",
-      "Implemented the responsive frontend.",
-      "Integrated WhatsApp and the contact flow.",
-      "Prepared and deployed the website on Vercel.",
-    ],
-    implementation: [
-      "The frontend uses HTML, CSS and JavaScript for its page structure, styling and interactions.",
-      "The content hierarchy separates the firm’s identity, services and contact information.",
-      "Responsive layouts preserve readable service information across desktop and mobile.",
-      "Contact calls to action provide a direct route to WhatsApp.",
-      "The live version is served through a Vercel URL.",
-    ],
-    result:
-      "A deployed institutional website that presents ERCON’s services and identity in one place and provides direct contact options for prospective clients.",
+      "A deployed model website demonstrating frontend design and implementation. It is not a real clinic or evidence of a client engagement.",
   },
   {
     slug: "accountability-buddy",
-    number: "03",
+    number: "02",
     title: "Accountability Buddy",
     subtitle: "Backend API",
     label: "Engineering Project",
@@ -185,51 +139,50 @@ export const projects: Project[] = [
       "A modular backend with a financial domain in active development, a documented API contract and 500+ automated tests. The public repository makes the architecture, business rules and testing work available for review. Productivity, fitness and nutrition remain scaffolded for future development.",
   },
   {
-    slug: "danielle-alves",
-    number: "04",
-    title: "Danielle Alves",
-    subtitle: "Nutrition Web Experience",
-    label: "Exploration",
+    slug: "clinica-generico",
+    number: "03",
+    title: "Vitta Clinic",
+    subtitle: "Healthcare Website Template",
+    label: "Example Template",
     filter: "exploration",
-    category: "Frontend Exploration",
+    category: "Healthcare Template / Demo",
     role: "Frontend Development / Web Design",
     description:
-      "A nutrition website exploration focused on a considered visual identity, clear content and a responsive reading experience.",
+      "An example clinic website template using the fictional Clínica Vitta identity. A demonstration of layout and service presentation, not a real client project.",
     technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
-    image: "/images/projects/danielle.webp",
-    imageAlt: "Danielle Alves nutrition website exploration",
+    image: "/images/projects/clinica-generico.webp",
+    imageAlt: "Vitta Clinic — fictional demonstration website",
     gallery: [
       {
-        src: "/images/projects/danielle.webp",
-        alt: "The Danielle Alves nutrition web experience",
+        src: "/images/projects/clinica-generico.webp",
+        alt: "Vitta Clinic: homepage of the demonstration website",
       },
       {
-        src: "/images/projects/danielle-detail.webp",
-        alt: "Nutrition specialties and editorial content on the Danielle Alves website exploration",
+        src: "/images/projects/clinica-generico-detail.webp",
+        alt: "Vitta Clinic: supporting content and visual composition in the demonstration",
       },
     ],
-    liveUrl: "https://nutricionista-danielle-alves.vercel.app",
+    liveUrl: "https://clinica-generico-template.vercel.app",
     overview:
-      "An independent frontend exploration for a nutrition-focused web experience. The page combines a specialist introduction, five areas of practice, in-person location information and direct contact links within an editorial visual direction.",
+      "A generic healthcare website template with Clínica Vitta as its demonstration identity. The services, insurer names, opening hours and contact details illustrate a possible clinic layout; they do not establish a real business or commercial partnership.",
     challenge:
-      "Explore how typography, imagery and content hierarchy can create a clear and approachable healthcare website while preserving a coherent experience across screen sizes.",
+      "Present multidisciplinary services in a compact, readable website structure that can serve as a visual example for a clinic.",
     approach:
-      "I used the project to develop the relationship between visual identity, page rhythm and responsive composition. The emphasis is on readable content and a calm presentation suited to a nutrition context.",
+      "A burgundy palette, rounded imagery and strong typography frame a simple sequence: introduction, clinic overview, services and contact. The template uses example content to demonstrate that structure.",
     contributions: [
-      "Explored the visual direction and page composition.",
-      "Implemented the Next.js frontend and responsive layouts.",
-      "Organized content and imagery into a coherent web experience.",
-      "Connected Instagram and direct WhatsApp contact links.",
+      "Designed and implemented the healthcare template.",
+      "Organized the clinic overview, service sections and example contact information.",
+      "Created responsive page compositions and a consistent visual system.",
     ],
     implementation: [
-      "Next.js, React and TypeScript support the interface, with Tailwind CSS for styling.",
-      "Responsive layouts adapt the visual composition to desktop and mobile.",
-      "Typography and spacing establish a readable content hierarchy.",
-      "The page presents five nutrition specialties and two in-person locations.",
-      "The appointment call to action opens a direct WhatsApp conversation.",
+      "Next.js, React and TypeScript structure the interface.",
+      "Tailwind CSS supports the layout and styling.",
+      "The page presents example medical consultations, laboratory tests and therapeutic services.",
+      "Contact information and outgoing links are demonstration placeholders, not a live booking service.",
     ],
     result:
-      "A deployed frontend exploration demonstrating visual execution, responsive composition and clear service presentation in a nutrition context.",
+      "A deployed example template for portfolio presentation. Clínica Vitta and the accompanying content are demonstrative; this is not a commissioned clinic website.",
+    githubUrl: "https://github.com/Ricardo-9/clinica-generico-template",
   },
 ];
 
